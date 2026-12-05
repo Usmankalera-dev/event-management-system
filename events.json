@@ -1,0 +1,17 @@
+[
+    {
+        "title": "Ahmed ki Shaadi",
+        "date": "2026-12-20",
+        "venue": "Royal Palace",
+        "guests": [],
+        "type": "wedding",
+        "decoration_cost": 50000
+    },
+    {
+        "title": "Superior Gold night",
+        "date": "2026-12-05",
+        "venue": "Superior university Gold Night",
+        "guests": [],
+        "type": "event"
+    }
+]

@@ -1,0 +1,21 @@
+[
+    {
+        "name": "Royal Palace",
+        "location": "Lahore",
+        "capacity": 500,
+        "price_per_day": 150000,
+        "booked_dates": [
+            "2026-12-20",
+            "2026-12-21"
+        ]
+    },
+    {
+        "name": "Superior university Gold Night",
+        "location": "Raiwind lahore Pakistan",
+        "capacity": 100,
+        "price_per_day": 2500,
+        "booked_dates": [
+            "2026-12-05"
+        ]
+    }
+]
